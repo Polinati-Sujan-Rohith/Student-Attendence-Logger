@@ -1,0 +1,1 @@
+The Student Attendance Logger is a Full-Stack web application designed to help educators, instructors, or team leads track daily attendance efficiently. Moving away from traditional paper-based logs, this application provides a modern, responsive digital solution to manage student rosters and log attendance statuses in real time.
