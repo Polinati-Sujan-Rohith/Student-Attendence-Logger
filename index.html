@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Attendance Logger</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>📋 Student Attendance Logger</h1>
+
+        <div class="top-section">
+            <label>Select Date:</label>
+            <input type="date" id="attendanceDate">
+            <button id="markAll">Mark All Present</button>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Roll No</th>
+                    <th>Student Name</th>
+                    <th>Present</th>
+                </tr>
+            </thead>
+            <tbody id="studentTable">
+                <!-- Student rows added by JavaScript -->
+            </tbody>
+        </table>
+
+        <button id="saveBtn">Save Attendance</button>
+
+        <h2>📅 Attendance History</h2>
+        <div id="history"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
